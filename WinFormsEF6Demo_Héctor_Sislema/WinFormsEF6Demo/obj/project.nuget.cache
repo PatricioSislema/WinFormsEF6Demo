@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "rfQfJTfUrIc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\hpatr\\Desktop\\WinFormsEF6Demo\\WinFormsEF6Demo\\WinFormsEF6Demo\\WinFormsEF6Demo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hpatr\\.nuget\\packages\\entityframework\\6.5.1\\entityframework.6.5.1.nupkg.sha512"
+  ],
+  "logs": []
+}
